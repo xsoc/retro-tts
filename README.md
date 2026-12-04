@@ -85,3 +85,9 @@ Web exports need a threads-enabled build for background rendering. Without threa
 The pronunciation dictionary (`addons/retro_tts/data/lexicon.txt`) is derived from the
 [CMU Pronouncing Dictionary](http://www.speech.cs.cmu.edu/cgi-bin/cmudict) and keeps its BSD licence
 (`addons/retro_tts/data/LICENSE-cmudict.txt`), which must ship with it.
+
+## Credits
+
+Pronunciations come from the [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict),
+Copyright (C) 1993-2015 Carnegie Mellon University, used under its BSD-style licence. See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the full text.
