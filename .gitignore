@@ -1,3 +1,5 @@
 # Godot 4
 .godot/
 /android/
+# Shared standards, fetched at check time from the pin in standards.pin; never committed.
+/standards/
