@@ -1,4 +1,0 @@
-# Bandit config (security rubric rules S2 and S3) for Python tooling.
-# scan.sh reports medium and high severity findings. A `# nosec` needs a
-# linked open issue on its line or in the comment block above (rule 2).
-exclude_dirs: ["standards", ".godot", ".build", "addons", "vendor", "third_party"]

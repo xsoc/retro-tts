@@ -1,8 +1,0 @@
-# Copy to osv-scanner.toml at the project root only to ignore an advisory
-# that doesn't apply. Every entry's reason links an open issue (scan.sh checks
-# it), and ignoreUntil keeps it from outliving the reason.
-#
-# [[IgnoredVulns]]
-# id = "GHSA-xxxx-xxxx-xxxx"
-# ignoreUntil = 2027-03-01
-# reason = "Only reachable from the editor plugin, never shipped: #41"

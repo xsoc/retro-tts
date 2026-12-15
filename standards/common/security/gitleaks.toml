@@ -1,5 +1,0 @@
-# Gitleaks config (security rubric rule S1): the standard rule set, nothing
-# removed. A false positive goes in the project's .gitleaksignore with a
-# comment line above it that links an open issue (checked by scan.sh).
-[extend]
-useDefault = true
