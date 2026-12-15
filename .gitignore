@@ -1,3 +1,5 @@
 # Godot 4
 .godot/
 /android/
+# Reserved for the shared standards fetched at check time (#3); never commit it.
+/standards/
