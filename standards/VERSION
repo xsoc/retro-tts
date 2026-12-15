@@ -1,0 +1,4 @@
+source: https://github.com/xsoc/shared-standards
+family: godot
+tag: v1.1.0
+commit: cefbaa41823a8eda49dcfdaf5f9a04a5e02043c7

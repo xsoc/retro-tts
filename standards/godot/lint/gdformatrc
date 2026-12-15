@@ -1,0 +1,2 @@
+# gdformat for every Godot project: Godot's own tab indent, 100 columns (gdlintrc's max-line-length).
+line_length: 100
